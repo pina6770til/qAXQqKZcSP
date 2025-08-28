@@ -1,0 +1,24 @@
+import random
+
+def random_number():
+    return random.randint(1, 100)
+
+def is_even(number):
+    if number % 2 == 0:
+        return True
+    return False
+
+def generate_random_numbers_list(length):
+    return [random_number() for _ in range(length)]
+
+def count_even_numbers(numbers_list):
+    count = 0
+    for number in numbers_list:
+        if is_even(number):
+            count += 1
+    return count
+
+random_numbers = generate_random_numbers_list(10)
+print("Random Numbers:", random_numbers)
+even_count = count_even_numbers(random_numbers)
+print("Number of even numbers:", even_count)
